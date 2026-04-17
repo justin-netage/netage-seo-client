@@ -44,5 +44,5 @@ export { buildRobots } from './robots.js';
 export type { RobotsOptions, RobotsGroup } from './robots.js';
 
 // Re-export every schema builder from the top-level so
-// `import { organization } from '@netage/seo-client'` works.
+// `import { organization } from '@justin-netage/netage-seo-client'` works.
 export * from './schema/index.js';

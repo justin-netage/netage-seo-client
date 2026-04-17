@@ -1,5 +1,5 @@
 /**
- * Shared public types for @netage/seo-client.
+ * Shared public types for @justin-netage/netage-seo-client.
  */
 
 export type RobotsIndex = 'index' | 'noindex';

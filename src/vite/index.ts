@@ -5,7 +5,7 @@ import { buildSitemap, type SitemapEntry } from '../sitemap.js';
 import { buildRobots, type RobotsOptions } from '../robots.js';
 import { resolveTitle } from '../meta.js';
 
-const INJECT_MARKER = '<!-- @netage/seo-client -->';
+const INJECT_MARKER = '<!-- @justin-netage/netage-seo-client -->';
 
 export interface SeoVitePluginOptions {
   /** Site-wide SEO defaults — applied to every route unless overridden. */
@@ -34,7 +34,7 @@ export interface SeoVitePluginOptions {
     includeSitemap?: boolean;
   };
   /**
-   * Inject a `<!-- @netage/seo-client -->` marker in `index.html` where
+   * Inject a `<!-- @justin-netage/netage-seo-client -->` marker in `index.html` where
    * the SEO tags land. Default: inject right before `</head>`.
    */
   marker?: boolean;
@@ -69,7 +69,7 @@ export function seoPlugin(options: SeoVitePluginOptions = {}): Plugin {
   const defaultConfig = options.default ?? {};
 
   return {
-    name: '@netage/seo-client',
+    name: '@justin-netage/netage-seo-client',
     enforce: 'pre',
     configResolved(config) {
       resolved = config;

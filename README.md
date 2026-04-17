@@ -1,4 +1,4 @@
-# @netage/seo-client
+# @justin-netage/netage-seo-client
 
 A batteries-included SEO toolkit for Vite sites.
 
@@ -22,7 +22,7 @@ A batteries-included SEO toolkit for Vite sites.
 ## Install
 
 ```bash
-npm install @netage/seo-client
+npm install @justin-netage/netage-seo-client
 # optional peers if you want the adapters:
 npm install react vue
 ```
@@ -34,8 +34,8 @@ npm install react vue
 ```ts
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-import { seoPlugin } from '@netage/seo-client/vite';
-import { organization, website } from '@netage/seo-client/schema';
+import { seoPlugin } from '@justin-netage/netage-seo-client/vite';
+import { organization, website } from '@justin-netage/netage-seo-client/schema';
 
 const BASE_URL = 'https://www.example.com';
 
@@ -101,7 +101,7 @@ defaults (title, meta, JSON-LD, canonical, OG/Twitter, icons, etc.).
 ### 2. Per-page SEO in React
 
 ```tsx
-import { Seo, breadcrumbs, article } from '@netage/seo-client/react';
+import { Seo, breadcrumbs, article } from '@justin-netage/netage-seo-client/react';
 
 export function BlogPost({ post }) {
   return (
@@ -154,7 +154,7 @@ export function BlogPost({ post }) {
 <!-- BlogPost.vue -->
 <script setup lang="ts">
 import { computed } from 'vue';
-import { useSeo, article, breadcrumbs } from '@netage/seo-client/vue';
+import { useSeo, article, breadcrumbs } from '@justin-netage/netage-seo-client/vue';
 
 const props = defineProps<{ post: Post }>();
 
@@ -185,7 +185,7 @@ useSeo(
 ## Vanilla / framework-less SPA
 
 ```ts
-import { applySeo, organization } from '@netage/seo-client';
+import { applySeo, organization } from '@justin-netage/netage-seo-client';
 
 applySeo({
   title: 'Pricing',
@@ -226,7 +226,7 @@ Outside of the Vite plugin you can generate either file imperatively — handy
 for server-rendered / dynamic sitemaps:
 
 ```ts
-import { buildSitemap, buildRobots } from '@netage/seo-client';
+import { buildSitemap, buildRobots } from '@justin-netage/netage-seo-client';
 
 const xml = buildSitemap({
   baseUrl: 'https://www.example.com',

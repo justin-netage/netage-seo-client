@@ -1,5 +1,5 @@
 {
-  "name": "@netage/seo-client",
+  "name": "@justin-netage/netage-seo-client",
   "version": "0.1.0",
   "description": "SEO toolkit for Vite sites: JSON-LD schema builders, meta/OG/Twitter tags, sitemap + robots.txt, plus React and Vue adapters.",
   "license": "MIT",
