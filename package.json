@@ -1,0 +1,91 @@
+{
+  "name": "@netage/seo-client",
+  "version": "0.1.0",
+  "description": "SEO toolkit for Vite sites: JSON-LD schema builders, meta/OG/Twitter tags, sitemap + robots.txt, plus React and Vue adapters.",
+  "license": "MIT",
+  "author": "Netage",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/justin-netage/netage-seo-client.git"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./schema": {
+      "types": "./dist/schema/index.d.ts",
+      "import": "./dist/schema/index.js",
+      "require": "./dist/schema/index.cjs"
+    },
+    "./vite": {
+      "types": "./dist/vite/index.d.ts",
+      "import": "./dist/vite/index.js",
+      "require": "./dist/vite/index.cjs"
+    },
+    "./react": {
+      "types": "./dist/react/index.d.ts",
+      "import": "./dist/react/index.js",
+      "require": "./dist/react/index.cjs"
+    },
+    "./vue": {
+      "types": "./dist/vue/index.d.ts",
+      "import": "./dist/vue/index.js",
+      "require": "./dist/vue/index.cjs"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm run build"
+  },
+  "keywords": [
+    "seo",
+    "vite",
+    "vite-plugin",
+    "json-ld",
+    "schema.org",
+    "structured-data",
+    "meta-tags",
+    "open-graph",
+    "twitter-card",
+    "sitemap",
+    "robots.txt",
+    "react",
+    "vue"
+  ],
+  "peerDependencies": {
+    "react": ">=17",
+    "vite": ">=4",
+    "vue": ">=3"
+  },
+  "peerDependenciesMeta": {
+    "react": { "optional": true },
+    "vite": { "optional": true },
+    "vue": { "optional": true }
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/react": "^18.2.0",
+    "react": "^18.2.0",
+    "tsup": "^8.0.2",
+    "typescript": "^5.4.0",
+    "vite": "^5.1.0",
+    "vue": "^3.4.0"
+  }
+}

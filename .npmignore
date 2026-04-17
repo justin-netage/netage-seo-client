@@ -1,0 +1,10 @@
+src
+tsconfig.json
+tsup.config.ts
+node_modules
+*.log
+.env
+.env.local
+.github
+.vscode
+.idea
